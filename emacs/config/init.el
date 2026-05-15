@@ -34,6 +34,7 @@
 (require 'hpb-emacs--configure-auto-save)
 (require 'hpb-emacs--configure-backup)
 
+(require 'hpb-compile)
 (require 'hpb-desktop)
 (require 'hpb-dired)
 (require 'hpb-editorconfig)
