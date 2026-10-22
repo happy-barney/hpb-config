@@ -1,5 +1,7 @@
 ;;; -*- Mode: Emacs-Lisp -*-
 
+(require 'hpb-string-inflection)
+
 (hpb-keymap--define hpb-text--keymap-insert
 	"Keymap with text insert / modify commands."
 
