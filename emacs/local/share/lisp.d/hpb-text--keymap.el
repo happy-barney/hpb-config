@@ -1,0 +1,12 @@
+;;; -*- Mode: Emacs-Lisp -*-
+
+(hpb-keymap--define hpb-text--keymap
+	"Keymap with text commands (bound to prefix in `global-map')."
+
+	:bind (
+		("i"    . (hpb-keymap--require 'hpb-text--keymap-insert))
+		("s"    . (hpb-keymap--require 'hpb-text--keymap-sort))
+	)
+)
+
+(provide 'hpb-text--keymap)
