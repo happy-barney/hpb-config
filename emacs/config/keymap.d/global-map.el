@@ -21,9 +21,27 @@
 		("<mouse-9>"        . #'next-buffer)
 		("<down-mouse-3>"   . #'mouse-buffer-menu)
 		("C-<down-mouse-3>" . #'mouse-buffer-menu)
+	)
+)
 
-		;; F-keys
+;; F-keys
+;;   Concept:
+;;   - <Fn>   - Primary action
+;;   - <C-Fn> - focused action
+;;   - <S-Fn> - Exploratory action (usually transient menu)
+;;   - <M-Fn> - Workflow action
+
+(use-package emacs          ; F1 - Help & documentation
+	:bind (
 		("<f1>"             . #'help-command)
+		("C-<f1>"           . #'describe-command)
+		("S-<f1>"           . #'hpb-transient--help-command)
+		("M-<f1>"           . #'info)
+	)
+)
+
+(use-package emacs
+	:bind (
 		("<f2>"             . #'save-buffer)
 		("<f3>"             . #'find-file)
 		("<f4>"             . #'revert-buffer)
