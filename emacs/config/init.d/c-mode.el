@@ -2,7 +2,6 @@
 
 (require 'hpb-c-mode)
 (require 'hpb-hook-newline-and-indent)
-;(require 'hpb-hook-enable-semantic)
 
 ;;; Registry mode
 (add-to-list 'auto-mode-alist '("\\.C\$"   . c++-mode))
@@ -44,6 +43,6 @@
 (add-hook 'c-mode-common-hook 'hpb-hook-c-mode-common)
 
 (add-hook 'c-mode-hook        'hpb-hook-c-mode)
-;(add-hook 'c-mode-hook        'hpb-hook-enable-semantic)
+;(add-hook 'c-mode-hook        'hpb-hook--enable-semantic)
 (add-hook 'c-mode-hook        #'hpb-hook--enable-index)
 
