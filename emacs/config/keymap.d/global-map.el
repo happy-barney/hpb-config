@@ -99,7 +99,7 @@
 (define-key global-map (kbd   "C-<f11>" ) 'execute-extended-command)
 (define-key global-map (kbd     "<f12>" ) #'hpb-buffer--kill-current)
 (define-key global-map (kbd   "C-<f12>" ) 'hpb-magit-stage-current-buffer)
-(define-key global-map (kbd "C-S-<f12>" ) 'hpb-kill-buffer-delete-file)
+(define-key global-map (kbd "C-S-<f12>" ) #'hpb-buffer--kill-current-delete-file)
 
 (define-key global-map (kbd "C-c M-%"          ) 'swap-words)
 (define-key global-map (kbd "C-c c"            ) 'compile)
