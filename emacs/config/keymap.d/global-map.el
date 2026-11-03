@@ -100,11 +100,15 @@
 ;		("<f11>"            . 'manual-entry)
 		("<f12>"            . #'hpb-buffer--kill-current)
 
-		("C-<f11>"          . #'execute-extended-command)
-		("C-<f12>"          . #'hpb-magit--stage-buffer-file)
-		("C-<f9>"           . #'next-error)
-
+		;; F12 - Destructive actions
+		("<f12>"            . #'hpb-buffer--kill-current)
+		;("C-<f12>"          . #'delete-frame)
+		("C-<f12>"          . #'ignore)
+		("S-<f12>"          . #'hpb-transient--destructive)
 		("C-S-<f12>"        . #'hpb-buffer--kill-current-delete-file)
+
+		("C-<f11>"          . #'execute-extended-command)
+		("C-<f9>"           . #'next-error)
 	)
 )
 
