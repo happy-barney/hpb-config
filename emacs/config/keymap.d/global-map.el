@@ -67,9 +67,16 @@
 	)
 )
 
+(use-package emacs          ; F5 - Buffer selection
+	:bind (
+		("<f5>"             . #'hpb-buffer--switch)
+		("C-<f5>"           . #'hpb-project--switch-buffer)
+		("S-<f5>"           . #'hpb-transient--buffer)
+	)
+)
+
 (use-package emacs
 	:bind (
-		("<f5>"             . #'switch-to-buffer)
 		("<f6>"             . #'other-window)
 ;		("<f7>"             . nil)
 		("<f8>"             . #'recenter)
@@ -78,13 +85,10 @@
 
 		("C-<f11>"          . #'execute-extended-command)
 		("C-<f12>"          . #'hpb-magit--stage-buffer-file)
-		("C-<f5>"           . #'hpb-project--switch-buffer)
 		("C-<f7>"           . #'previous-buffer)
 		("C-<f8>"           . #'next-buffer)
 		("C-<f9>"           . #'next-error)
 		("C-<f10>"          . #'previous-error)
-
-		("S-<f5>"           . #'switch-to-buffer-other-frame)
 
 		("C-S-<f12>"        . #'hpb-buffer--kill-current-delete-file)
 	)
