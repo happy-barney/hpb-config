@@ -302,8 +302,7 @@
  '(version-control t)
  '(web-mode-markup-indent-offset 2)
  '(whitespace-line-column nil)
- '(xsl-element-indent-step 2)
- '(yas-snippet-dirs (quote ("~/.cache/emacs/yasnippet/snippets"))))
+ '(xsl-element-indent-step 2))
 (custom-set-faces
  ;; custom-set-faces was added by Custom.
  ;; If you edit it by hand, you could mess it up, so be careful.

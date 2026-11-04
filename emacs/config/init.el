@@ -30,6 +30,8 @@
 ;;; Package pre-loaded for usage by init files
 (require 'use-package)
 
+(require 'hpb-yasnippet)
+
 (hpb-emacs--load-directory "~/.config/emacs/init.d/")
 (hpb-emacs--load-directory "~/.config/emacs/keymap.d/")
 (hpb-emacs--load-directory "~/.local/share/emacs/advice.d/")
