@@ -2,25 +2,8 @@
 (require 'sh-script)
 (require 'hl-line)
 
-(defun hpb-sh-outline-level ()
-  (or
-   ;; Commented outline heading
-   (and (string-match (rx
-		       (* space)
-		       (one-or-more (syntax comment-start))
-		       (one-or-more space)
-		       (group (one-or-more "\*"))
-		       (one-or-more space))
-		      (match-string 0))
-	(- (match-end 1) (match-beginning 1) 1))
-
-   ;; Keyword/function heading
-   ;; Add 8 (the highest standard outline level) to every keyword
-   ;; heading
-   (+ 8 (- (match-end 3) (match-beginning 3)))))
-
 (defun hpb-sh-mode-outline-hook ()
-  (setq outline-level 'hpb-sh-outline-level)
+  (setq outline-level 'hpb-sh--outline-level)
   (setq outline-regexp
 	(rx
 	 (group
