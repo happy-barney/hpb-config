@@ -34,8 +34,10 @@
 (require 'hpb-string-inflection)
 (require 'hpb-viper)
 (require 'hpb-whitespace)
-(require 'hpb-yaml-mode)
 (require 'hpb-yasnippet)
+
+(require 'hpb-sh-mode)
+(require 'hpb-yaml-mode)
 
 (hpb-emacs--load-directory "~/.config/emacs/init.d/")
 (hpb-emacs--load-directory "~/.config/emacs/keymap.d/")
