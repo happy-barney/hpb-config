@@ -31,6 +31,7 @@
 (require 'use-package)
 
 (require 'hpb-helm-projectile)
+(require 'hpb-org)
 (require 'hpb-projectile)
 (require 'hpb-recentf)
 (require 'hpb-smerge)
