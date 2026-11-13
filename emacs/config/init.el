@@ -31,6 +31,7 @@
 (require 'use-package)
 
 (require 'hpb-helm-projectile)
+(require 'hpb-hl-line)
 (require 'hpb-ibuffer)
 (require 'hpb-magit)
 (require 'hpb-markdown)
