@@ -57,6 +57,8 @@
 (require 'hpb-whitespace)
 (require 'hpb-yasnippet)
 
+(require 'hpb-c-mode)
+(require 'hpb-c++-mode)
 (require 'hpb-perl-mode)
 (require 'hpb-sh-mode)
 (require 'hpb-yaml-mode)

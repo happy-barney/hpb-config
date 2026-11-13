@@ -1,54 +1,29 @@
 ;;; -*- Mode: Emacs-Lisp -*-
-;;; C mode customization
-(require 'cc-mode)
-(require 'outline)
 
-;;; Variables
-(defconst hpb-c-mode-outline-regexp
-   "^[ \t]*[#a-zA-Z0-9./]"
-   "Customized outline regexp"
-  )
+(use-package cc-mode
+	:ensure nil
 
-(defun hpb-c-mode-debug-current-outline-level ()
-  (interactive)
+	:mode (
+		("\\.xs\\'"     . c-mode)
+	)
 
-  (message (concat
-			"Level: "
-			(number-to-string (hpb-c-mode-outline-level))
-			"; [1] " (match-string 1)
-			"; [2] " (match-string 2)
-			"; [3] " (match-string 3)
-			)
-		   ))
+	:init
+		(hpb-comment--add-column-alist 'c-mode 41)
 
-;;; Functions
-(defun hpb-c-mode-outline-level ()
-  "Calculate outline level"
-  (interactive)
-  (looking-at "^\\([ \t]*\\)\\([^a-zA-Z0-9/.#]\\)?\\(.\\)?" )
-  (cond ((match-string 2) 999)
-		((match-string 3) (string-width (match-string 1)))
-        (t 999)
-        ))
+	:bind (
+		:map            c-mode-map
+		("<return>"     . newline-and-indent)
+	)
 
-(defun hpb-hook-c-mode-common ()
-  "Common customizations"
-  (interactive)
+	;; add-hook prepends: the last one runs first, the style must precede local config
+	:hook (
+		(c-mode         . hpb-hook--load-local-config)
+		(c-mode         . hpb-hook--enable-index)
+		(c-mode         . hpb-hook--configure-outline)
+		(c-mode         . hpb-comment--set-comment-column-hook)
+		(c-mode         . hpb-c-mode--turn-off-electric-state)
+		(c-mode         . hpb-c-mode--style-hook)
+	)
+)
 
-  (outline-minor-mode t)
-  (hpb-hook--load-local-config 'c-mode-common)
-  )
-
-(defun hpb-hook-c-mode ()
-  "C-mode customizations"
-  (interactive)
-
-  (setq outline-regexp  hpb-c-mode-outline-regexp)
-  (setq outline-level  'hpb-c-mode-outline-level)
-
-  (c-toggle-electric-state -1)
-  (hpb-hook--load-local-config)
-  )
-
-;;; Provide
 (provide 'hpb-c-mode)
