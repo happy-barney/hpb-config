@@ -30,6 +30,7 @@
 ;;; Package pre-loaded for usage by init files
 (require 'use-package)
 
+(require 'hpb-emacs--configure)
 (require 'hpb-emacs--configure-auto-save)
 (require 'hpb-emacs--configure-backup)
 
