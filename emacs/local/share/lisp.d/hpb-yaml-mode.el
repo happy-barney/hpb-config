@@ -1,8 +1,11 @@
 ;;; -*- Mode: Emacs-Lisp -*-
 
+(require 'hpb-viper)
+
 (use-package yaml-mode
 	:ensure t
 	:pin    melpa-stable
+	:after  viper
 
 	:mode
 		("\\.ya?ml\\'"  . yaml-mode)

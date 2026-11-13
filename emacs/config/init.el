@@ -30,6 +30,7 @@
 ;;; Package pre-loaded for usage by init files
 (require 'use-package)
 
+(require 'hpb-viper)
 (require 'hpb-whitespace)
 (require 'hpb-yaml-mode)
 (require 'hpb-yasnippet)
