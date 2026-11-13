@@ -30,6 +30,8 @@
 ;;; Package pre-loaded for usage by init files
 (require 'use-package)
 
+(require 'hpb-helm-projectile)
+(require 'hpb-projectile)
 (require 'hpb-recentf)
 (require 'hpb-smerge)
 (require 'hpb-string-inflection)
