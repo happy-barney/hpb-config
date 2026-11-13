@@ -34,6 +34,7 @@
 (require 'hpb-emacs--configure-auto-save)
 (require 'hpb-emacs--configure-backup)
 
+(require 'hpb-dired)
 (require 'hpb-editorconfig)
 (require 'hpb-evil-numbers)
 (require 'hpb-font-lock)
