@@ -30,6 +30,7 @@
 ;;; Package pre-loaded for usage by init files
 (require 'use-package)
 
+(require 'hpb-helm)
 (require 'hpb-helm-projectile)
 (require 'hpb-hl-line)
 (require 'hpb-ibuffer)
