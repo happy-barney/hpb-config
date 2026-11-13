@@ -34,6 +34,7 @@
 (require 'hpb-emacs--configure-auto-save)
 (require 'hpb-emacs--configure-backup)
 
+(require 'hpb-desktop)
 (require 'hpb-dired)
 (require 'hpb-editorconfig)
 (require 'hpb-evil-numbers)
@@ -68,3 +69,5 @@
 
 (put 'downcase-region 'disabled nil)
 (put 'upcase-region 'disabled nil)
+
+(desktop-read)
