@@ -30,6 +30,7 @@
 ;;; Package pre-loaded for usage by init files
 (require 'use-package)
 
+(require 'hpb-yaml-mode)
 (require 'hpb-yasnippet)
 
 (hpb-emacs--load-directory "~/.config/emacs/init.d/")
