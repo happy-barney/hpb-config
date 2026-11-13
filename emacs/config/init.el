@@ -30,6 +30,8 @@
 ;;; Package pre-loaded for usage by init files
 (require 'use-package)
 
+(require 'hpb-emacs--configure-backup)
+
 (require 'hpb-evil-numbers)
 (require 'hpb-font-lock)
 (require 'hpb-helm)
