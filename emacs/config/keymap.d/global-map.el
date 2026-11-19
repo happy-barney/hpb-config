@@ -2,7 +2,6 @@
 
 (define-key global-map (kbd "C-x C-z"      ) nil) ; default: iconify-or-deiconify-frame
 (define-key global-map (kbd "C-x <return>" ) nil) ; default: prefix (choose coding system)
-(define-key global-map (kbd "C-x m"        ) (hpb-keymap--require 'hpb-magit--keymap))
 
 (define-key global-map (kbd "C-<down-mouse-3>") 'mouse-buffer-menu)
 

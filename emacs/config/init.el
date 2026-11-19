@@ -31,6 +31,7 @@
 (require 'use-package)
 
 (require 'hpb-helm-projectile)
+(require 'hpb-magit)
 (require 'hpb-modeline)
 (require 'hpb-move-text)
 (require 'hpb-org)
