@@ -9,10 +9,11 @@
 		("u"    . #'string-inflection-underscore)
 		("y"    . #'copyright-update)
 
-		("["    . #'insert-pair)
-		("\""   . #'insert-pair)
-		("{"    . #'insert-pair)
-		("\""   . #'insert-pair)
+		("("    . #'hpb-text--self-insert)
+		("["    . #'hpb-text--self-insert)
+		("{"    . #'hpb-text--self-insert)
+		("\""   . #'hpb-text--self-insert)
+		("'"    . #'hpb-text--self-insert)
 	)
 )
 
