@@ -7,7 +7,7 @@
 		("B"    . #'magit-blame-quit)
 		("E"    . #'magit-ediff-stage)
 
-		("a"    . #'hpb-magit-stage-current-buffer)
+		("a"    . #'hpb-magit--stage-buffer-file)
 		("b"    . #'magit-blame)
 		("e"    . #'magit-ediff-compare)
 		("l"    . #'magit-log-buffer-file)
