@@ -4,7 +4,18 @@
 	"Keymap to toggle parentheses"
 
 	:bind (
+		("0" . #'hpb-text--parens-set)
+		("9" . #'hpb-text--parens-set)
+
 		("%" . #'hpb-text--parens-toggle)
+		("(" . #'hpb-text--parens-set)
+		(")" . #'hpb-text--parens-set)
+		("[" . #'hpb-text--parens-set)
+		("]" . #'hpb-text--parens-set)
+		("{" . #'hpb-text--parens-set)
+		("}" . #'hpb-text--parens-set)
+		("<" . #'hpb-text--parens-set)
+		(">" . #'hpb-text--parens-set)
 	)
 )
 
