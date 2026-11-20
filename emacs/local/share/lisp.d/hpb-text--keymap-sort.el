@@ -4,9 +4,9 @@
 	"Keymap with text sorting commands."
 
 	:bind (
-		("l" . #'sort-lines)
-		("p" . #'sort-paragraphs)
-		("i" . #'hpb-sort-lines-in-paragraph)
+		("i"    . #'hpb-text--sort-paragraph-lines)
+		("l"    . #'sort-lines)
+		("p"    . #'sort-paragraphs)
 	)
 )
 
