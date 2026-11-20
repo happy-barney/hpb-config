@@ -6,6 +6,8 @@
 	:bind (
 		("i"    . (hpb-keymap--require 'hpb-text--keymap-insert))
 		("s"    . (hpb-keymap--require 'hpb-text--keymap-sort))
+
+		("%"    . (hpb-keymap--require 'hpb-text--keymap-parens))
 	)
 )
 
