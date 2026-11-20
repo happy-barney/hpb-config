@@ -16,6 +16,7 @@
 		("{"    . #'hpb-text--self-insert)
 		("\""   . #'hpb-text--self-insert)
 		("'"    . #'hpb-text--self-insert)
+		(";"    . #'hpb-text--self-insert)
 	)
 )
 

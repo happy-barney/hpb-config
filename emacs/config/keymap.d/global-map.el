@@ -108,7 +108,6 @@
 		("C-S-<f12>"        . #'hpb-buffer--kill-current-delete-file)
 
 		("C-<f11>"          . #'execute-extended-command)
-		("C-<f9>"           . #'next-error)
 	)
 )
 
