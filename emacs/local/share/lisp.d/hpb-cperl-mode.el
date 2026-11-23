@@ -98,4 +98,4 @@
 		(cperl-nonoverridable-face  ((t (:foreground "dark cyan"))))
 )
 
-(provide 'hpb-init--perl-mode)
+(provide 'hpb-cperl-mode)
