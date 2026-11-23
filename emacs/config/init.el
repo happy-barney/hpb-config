@@ -30,6 +30,7 @@
 ;;; Package pre-loaded for usage by init files
 (require 'use-package)
 
+(require 'hpb-recentf)
 (require 'hpb-smerge)
 (require 'hpb-string-inflection)
 (require 'hpb-viper)
