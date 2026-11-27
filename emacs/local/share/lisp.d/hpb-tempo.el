@@ -1,6 +1,9 @@
 ;;; -*- Mode: Emacs-Lisp -*-
 
 (require 'tempo)
+
+(defvar hpb-email nil
+  "Email address inserted by tempo token `my-email'.")
 (setq tempo-interactive t)
 
 (defvar tempo-initial-pos nil

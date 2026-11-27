@@ -15,4 +15,4 @@
 	)
 )
 
-(provide 'hpb-init--puppet-mode)
+(provide 'hpb-puppet)
