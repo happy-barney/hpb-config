@@ -4,7 +4,7 @@
 (defun hpb-hook--cperl-mode ()
 	(interactive)
 
-	(hpb-hook--configure-outline)
+	(hpb-outline--configure-hook)
 
 	(hpb-hook--load-local-config)
 )

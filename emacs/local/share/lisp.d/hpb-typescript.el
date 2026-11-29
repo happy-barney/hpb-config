@@ -8,7 +8,7 @@
 		(typescript-indent-level 2)
 
 	:hook (
-		(typescript-mode . hpb-hook--configure-outline)
+		(typescript-mode . hpb-outline--configure-hook)
 		(typescript-mode . hpb-hook--disable-indent-tabs-mode)
 	)
 )

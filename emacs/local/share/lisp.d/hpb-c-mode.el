@@ -19,7 +19,7 @@
 	:hook (
 		(c-mode         . hpb-hook--load-local-config)
 		(c-mode         . hpb-hook--enable-index)
-		(c-mode         . hpb-hook--configure-outline)
+		(c-mode         . hpb-outline--configure-hook)
 		(c-mode         . hpb-comment--set-comment-column-hook)
 		(c-mode         . hpb-c-mode--turn-off-electric-state)
 		(c-mode         . hpb-c-mode--style-hook)

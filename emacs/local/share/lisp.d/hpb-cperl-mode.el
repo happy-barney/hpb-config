@@ -93,8 +93,8 @@
 		(cperl-regexp-scan                          nil)
 
 	:custom-face
-		(cperl-array-face           ((t (:foreground "MediumPurple4" :background nil :bold t))))
-		(cperl-hash-face            ((t (:foreground "DarkOrchid4"   :background nil :italic nil))))
+		(cperl-array-face           ((t (:foreground "MediumPurple4" :background 'unspecified :bold t))))
+		(cperl-hash-face            ((t (:foreground "DarkOrchid4"   :background 'unspecified :italic nil))))
 ;		(cperl-nonoverridable-face  ((t (:foreground "dark cyan"))))
 		(cperl-nonoverridable-face  ((t (:foreground "firebrick4"))))
 )
